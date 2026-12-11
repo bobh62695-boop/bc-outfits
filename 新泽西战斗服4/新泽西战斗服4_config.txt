@@ -4,7 +4,7 @@
   "textures": [
     {
       "Alias": "空置机甲驾驶舱_正面正交0度_透明",
-      "TextureURL": "https://cdn.jsdelivr.net/gh/pumpkin-wardrobe/bc-outfits@main/%E6%96%B0%E6%B3%BD%E8%A5%BF%E6%88%98%E6%96%97%E6%9C%8D4/01_%E7%A9%BA%E7%BD%AE%E6%9C%BA%E7%94%B2%E9%A9%BE%E9%A9%B6%E8%88%B1_%E6%AD%A3%E9%9D%A2%E6%AD%A3%E4%BA%A40%E5%BA%A6_%E9%80%8F%E6%98%8E_1796998123202.png",
+      "TextureURL": "https://cdn.jsdelivr.net/gh/pumpkin-wardrobe/bc-outfits@main/%E6%96%B0%E6%B3%BD%E8%A5%BF%E6%88%98%E6%96%97%E6%9C%8D4/01_%E7%A9%BA%E7%BD%AE%E6%9C%BA%E7%94%B2%E9%A9%BE%E9%A9%B6%E8%88%B1_%E6%AD%A3%E9%9D%A2%E6%AD%A3%E4%BA%A40%E5%BA%A6_%E9%80%8F%E6%98%8E_1796999955978.png",
       "OffsetX": -375,
       "OffsetY": -975,
       "ScaleX": 100,
@@ -20,7 +20,23 @@
     },
     {
       "Alias": "角色驾驶舱内_正面正交0度_透明",
-      "TextureURL": "https://cdn.jsdelivr.net/gh/pumpkin-wardrobe/bc-outfits@main/%E6%96%B0%E6%B3%BD%E8%A5%BF%E6%88%98%E6%96%97%E6%9C%8D4/02_%E8%A7%92%E8%89%B2%E9%A9%BE%E9%A9%B6%E8%88%B1%E5%86%85_%E6%AD%A3%E9%9D%A2%E6%AD%A3%E4%BA%A40%E5%BA%A6_%E9%80%8F%E6%98%8E_1796998123202.png",
+      "TextureURL": "https://cdn.jsdelivr.net/gh/pumpkin-wardrobe/bc-outfits@main/%E6%96%B0%E6%B3%BD%E8%A5%BF%E6%88%98%E6%96%97%E6%9C%8D4/02_%E8%A7%92%E8%89%B2%E9%A9%BE%E9%A9%B6%E8%88%B1%E5%86%85_%E6%AD%A3%E9%9D%A2%E6%AD%A3%E4%BA%A40%E5%BA%A6_%E9%80%8F%E6%98%8E_1796999955978.png",
+      "OffsetX": -375,
+      "OffsetY": -975,
+      "ScaleX": 100,
+      "ScaleY": 100,
+      "ScaleLocked": true,
+      "Rotation": 0,
+      "Visible": true,
+      "Opacity": 100,
+      "MirrorH": false,
+      "MirrorV": false,
+      "PoseSettings": {},
+      "RemoveBackground": false
+    },
+    {
+      "Alias": "机甲驾驶舱盖_30%透明玻璃_正面正交0度 2",
+      "TextureURL": "https://cdn.jsdelivr.net/gh/pumpkin-wardrobe/bc-outfits@main/%E6%96%B0%E6%B3%BD%E8%A5%BF%E6%88%98%E6%96%97%E6%9C%8D4/03_%E6%9C%BA%E7%94%B2%E9%A9%BE%E9%A9%B6%E8%88%B1%E7%9B%96_30%25%E9%80%8F%E6%98%8E%E7%8E%BB%E7%92%83_%E6%AD%A3%E9%9D%A2%E6%AD%A3%E4%BA%A40%E5%BA%A6_2_1796999955978.png",
       "OffsetX": -375,
       "OffsetY": -975,
       "ScaleX": 100,
@@ -37,7 +53,8 @@
   ],
   "overridePriority": {
     "Layer1": 5,
-    "Layer2": 56
+    "Layer2": 56,
+    "Layer3": 57
   },
   "hideEmoticon": false,
   "hideCosplay": false,
