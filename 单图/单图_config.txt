@@ -1,0 +1,43 @@
+{
+  "type": "ShuangCustomAssets",
+  "version": 7,
+  "textures": [
+    {
+      "Alias": "单图柯本斯",
+      "TextureURL": "https://cdn.jsdelivr.net/gh/pumpkin-wardrobe/bc-outfits@main/%E5%8D%95%E5%9B%BE/01_%E5%8D%95%E5%9B%BE%E6%9F%AF%E6%9C%AC%E6%96%AF_1797080622473.png",
+      "OffsetX": -375,
+      "OffsetY": -975,
+      "ScaleX": 100,
+      "ScaleY": 100,
+      "ScaleLocked": true,
+      "Rotation": 0,
+      "Visible": true,
+      "Opacity": 100,
+      "MirrorH": false,
+      "MirrorV": false,
+      "PoseSettings": {},
+      "RemoveBackground": false
+    }
+  ],
+  "overridePriority": {
+    "Layer1": 28
+  },
+  "hideEmoticon": false,
+  "hideCosplay": false,
+  "hideFacial": false,
+  "hideHead": false,
+  "hideBodyUpper": false,
+  "hideBodyLower": false,
+  "hideClothing": false,
+  "hideItems": false,
+  "hideOnlyWhenReady": false,
+  "hideOverrides": {
+    "HairFront": true,
+    "HairBack": true,
+    "新前发_Luzi": true,
+    "新后发_Luzi": true,
+    "额外头发_Luzi": true,
+    "新前发_Luzi_stack": true,
+    "新后发_Luzi_stack": true
+  }
+}
